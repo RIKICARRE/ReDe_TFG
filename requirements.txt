@@ -1,0 +1,8 @@
+asgiref==3.8.1
+Django==5.1.3
+sqlparse==0.5.1
+yagmail==0.15.293
+keyring==25.5.0
+keyrings.alt
+gunicorn==23.0.0
+whitenoise==6.8.2

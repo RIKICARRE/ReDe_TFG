@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Inicio | ReDe{% endblock %}
+
+{% block main_classes %}mt-0{% endblock %}
+
+{% block content %}
+    <div class="relative w-full h-screen bg-cover bg-center" style="background-image: url('{% static 'images/fondo.jpg' %}');">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center">
+            <!-- Escudo del pueblo -->
+            <img src="{% static 'images/escudo.png' %}" alt="Escudo del Pueblo" class="h-auto w-32 mb-4">
+            
+            <!-- Título principal -->
+            <h1 class="text-4xl font-extrabold text-white">Bienvenido/a a ReDe</h1>
+            
+            <!-- Subtítulo -->
+            <p class="mt-4 text-lg text-gray-300">Reservas Deportivas para Villanueva de las Cruces</p>
+        </div>
+    </div>
+
+    <!-- Example Extra Content -->
+    <div class="bg-gray-200 py-16">
+        <!-- Section 1 -->
+        <div class="bg-gray-100 flex flex-col md:flex-row items-center py-16 px-4 max-w-7xl mx-auto">
+            <div class="flex-1 md:pr-8">
+                <h2 class="text-3xl font-bold text-blue-600">Reserva Instalaciones Deportivas</h2>
+                <p class="mt-4 text-gray-700">
+                    Encuentra y reserva instalaciones deportivas en tu pueblo con facilidad y rapidez. Nuestra aplicación está diseñada para que puedas planificar tu tiempo deportivo sin complicaciones.
+                </p>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <video autoplay muted playsinline loop class="rounded-lg shadow-lg w-4/4" style="object-fit: cover; background: black;">
+                    <source src="{% static 'images/video_inicio.mp4' %}" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="bg-gray-100 flex flex-col md:flex-row-reverse items-center py-16 px-4 max-w-7xl mx-auto">
+            <div class="flex-1 md:pl-8">
+                <h2 class="text-3xl font-bold text-blue-600">Gestiona tus Reservas</h2>
+                <p class="mt-4 text-gray-700">
+                    Revisa, administra y mantén el control total sobre tus reservas activas en tiempo real desde cualquier dispositivo. 
+                    Nuestra plataforma está diseñada para ofrecerte una experiencia fluida y accesible, permitiéndote gestionar tus horarios, 
+                    realizar cambios en tus reservas o cancelarlas en cuestión de segundos.
+            </div>
+            <div class="flex-1 flex justify-center">
+                <video autoplay muted playsinline loop class="rounded-lg shadow-lg w-3/4" style="object-fit: cover; background: black;">
+                    <source src="{% static 'images/video_reservas.mp4' %}" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="bg-gray-100 flex flex-col md:flex-row items-center py-16 px-4 max-w-7xl mx-auto">
+            <div class="flex-1 md:pr-8">
+                <h2 class="text-3xl font-bold text-blue-600">Estamos aquí para ayudarte</h2>
+                <p class="mt-4 text-gray-700">
+                    Ante cualquier inconveniente o duda que pueda surgir, nuestro equipo de soporte está siempre dispuesto a brindarle la ayuda que necesita. 
+                    Estamos comprometidos a ofrecerle un servicio rápido, eficiente y personalizado para garantizar su tranquilidad. 
+                    No dude en contactarnos; estaremos encantados de asistirle en cada paso del camino.
+            </div>
+            <div class="flex-1 flex justify-center">
+                <video autoplay muted playsinline loop class="rounded-lg shadow-lg w-2/4" style="object-fit: cover; background: black;">
+                    <source src="{% static 'images/video_contacto.mp4' %}" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </div>
+    </div>
+{% endblock %}
